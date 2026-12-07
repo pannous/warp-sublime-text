@@ -279,6 +279,16 @@ x = type value
 
 try_name(role: text, number: int): Node := fresh_name("try·" + role, number)
 # <- entity.name.function.warp
+#        ^^^^ variable.parameter.warp - entity.name
+#              ^^^^ support.type.warp
+
+refitted(built: Node, original: Node) as Node := { with_facts_of(positioned_like(built, original), original) }
+#        ^^^^^ meta.parameters.warp variable.parameter.warp
+#               ^^^^ meta.parameters.warp support.type.warp
+#                                                                         ^^^^^ - variable.parameter
+
+person = {name: "Alice"}
+#         ^^^^ entity.name.key.warp
 #                                  ^^^^ - entity.name
 
 items(xs: list<Node>, f: (int)->int): [Node]? := xs
