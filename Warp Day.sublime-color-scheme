@@ -1,0 +1,8 @@
+{
+	// merged into the user's Warp Day scheme (Sublime Text 4 combines color schemes of the same name):
+	// a definition's parameters: the type carries the color, the name reads as plain text
+	"rules": [
+		{"name": "warp parameter name", "scope": "source.warp meta.parameters variable.parameter", "foreground": "var(grey3)"},
+		{"name": "warp parameter type", "scope": "source.warp meta.parameters support.type", "foreground": "var(orange)"}
+	]
+}
